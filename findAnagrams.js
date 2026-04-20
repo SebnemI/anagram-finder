@@ -12,7 +12,7 @@ function buildAnagramKey(word) {
 }
 
 function buildAnagramGroups(words) {
-    const groups = new Map();
+    const groups = {};
 
     words.forEach(word => {
         const anagramKey = buildAnagramKey(word);
